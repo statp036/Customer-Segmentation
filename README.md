@@ -1,6 +1,6 @@
 # 🛍️ Customer Segmentation & Market Basket Analysis
 
-![Python](https://img.shields.io/badge/Python-3.8%2B-blue?logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3%2B-blue?logo=python&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Google%20Colab-Notebooks-F9AB00?logo=googlecolab&logoColor=white)
 ![Data Science](https://img.shields.io/badge/Focus-Customer%20Analytics-success)
 
