@@ -19,7 +19,7 @@ This project segments e-commerce users into distinct behavioral clusters and app
 The workflow is divided into three modular stages, available directly in Google Colab:
 
 | Stage | Notebook |
-| :--- | :--- | :--- |
+| :--- | :--- |
 | **1. Data Preprocessing** | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1AGLDZn4AUgXzqiUuEcXeSliHOda6nG2E?usp=sharing) |
 | **2. Customer Clustering** | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1XgQj7Aq-yHgofMl5hjxfW-LJ-nepc1k-?usp=sharing) |
 | **3. Market Basket Analysis** | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1eP7_YFWQV0OS4Tn3BNqkcwym7wTIDOEb?usp=sharing) |
